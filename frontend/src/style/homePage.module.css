@@ -1,0 +1,350 @@
+/* banner box start */
+
+.bannerBox {
+    width: 100%;
+    height: 480px;
+    overflow: hidden;
+    position: relative;
+}
+
+.bannerBox img {
+    width: 100%;
+}
+
+.bannerContent img {
+    width: 140px;
+}
+
+.bannerContent {
+    width: 45%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    text-align: center;
+    row-gap: 15px;
+    position: absolute;
+    right: 100px;
+    top: 100px;
+}
+
+.bannerContent h1 {
+    color: #fff;
+    font-family: Lucida Sans;
+    font-size: 3rem;
+}
+
+.bannerContent h2 {
+    font-size: 1.4rem;
+    font-family: var(--third-heading);
+    margin-top: -17px;
+}
+
+.bannerContent p {
+    font-size: 0.86rem;
+    font-family: var(--third-heading);
+}
+
+.bannerContent button {
+    width: 210px;
+    height: 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+    color: #fff;
+    background-color: var(--primary-color);
+}
+
+.bannerContent button:hover {
+    cursor: pointer;
+    background-color: transparent;
+    color: var(--primary-color);
+    transition: 0.3s;
+    border: 2px solid var(--primary-color);
+}
+
+/* banner end  */
+
+/* how rishtowa work  */
+
+.howRistowaWorks {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 30px;
+    padding-block: 100px;
+}
+
+.howRistowaWorks h1 {
+    font-family: cursive;
+    font-size: 2rem;
+    color: var(--primary-color);
+}
+
+.stepTitle {
+    font-family: var(--third-heading);
+    font-size: 0.86rem;
+    margin-top: -28px;
+}
+
+.stepContainer {
+    display: flex;
+    width: 70%;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.stepSections {
+    width: 24%;
+    height: 200px;
+    background-color: var(--primary-color);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    text-align: center;
+    border-radius: 20px;
+    row-gap: 10px;
+    padding: 50px 10px;
+}
+
+.stepSections i {
+    font-size: 1.8rem;
+}
+
+.stepSections h3 {
+    font-family: var(--first-heading);
+    font-size: 0.84rem;
+    font-weight: 400;
+}
+
+.stepSections p {
+    font-family: var(--third-heading);
+    font-size: 0.60rem;
+    text-align: center;
+    color: var(--grey-color2);
+}
+
+/* why choose rishtowa  */
+
+.whyChooseUsContainer {
+    width: 100%;
+    height: 320px;
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 30px;
+    position: relative;
+}
+
+.whyChooseUsContainer h1 {
+    font-family: cursive;
+    font-size: 2rem;
+    color: #fff;
+}
+
+.whyStepTitle {
+    font-family: var(--third-heading);
+    font-size: 0.86rem;
+    margin-top: -28px;
+    color: var(--grey-color2);
+} 
+
+.whyStepContainer {
+    display: flex;
+    width: 70%;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    position: absolute;
+    top: 240px;
+    column-gap: 40px;
+}
+
+.whyStepSections {
+     width: 24%;
+    height: 200px;
+    background-color: #fff;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    text-align: center;
+    border-radius: 20px;
+    row-gap: 10px;
+    padding: 50px 10px;
+    box-shadow: 2px 2px 4px rgb(58, 58, 58);
+}
+
+.whyStepSections i {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+}
+
+.whyStepSections h3 {
+    font-family: var(--first-heading);
+    font-size: 0.84rem;
+    font-weight: 400;
+}
+
+.whyStepSections p {
+    font-family: var(--third-heading);
+    font-size: 0.60rem;
+    text-align: center;
+    color: var(--grey-color);
+}
+
+/* why choose rishtowa section end  */
+
+/* Welcome section start  */
+
+.welcomeSectionContainer {
+    width: 100%;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 100px 150px;
+    margin-top: 200px;
+    row-gap: 60px;
+}
+
+.welcomeContainer {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    row-gap: 30px;
+    
+}
+
+.welcomeImageSection {
+    flex-basis: 50%;
+    display: flex;
+    align-items: center;
+    height: auto;
+    position: relative;
+}
+
+.cuppleImg1 {
+    width: 80%;
+    border-radius: 30px;
+    box-shadow: 2px 2px 4px rgb(58, 58, 58);
+}
+
+.cuppleImg2 {
+    width: 70%;
+    position: absolute;
+    right: 0px;
+    bottom: 0px;
+    border-radius: 0px 50px 0px 50px;
+    border: 10px solid #fff;
+}
+
+.welcomeContentSection {
+    flex-basis: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-inline: 40px;
+    row-gap: 18px;
+}
+
+.welcomeContentSection h1 {
+    font-family: var(--second-heading);
+    text-align: center;
+    letter-spacing: 4px;
+    word-spacing: 2px;
+    color: var(--primary-color);
+}
+
+.welcomeContentSection h1 i {
+    color: red;
+}
+
+.welcomeContentSection p {
+    font-family: var(--first-heading);
+    font-size: 0.66rem;
+    text-align: justify;
+    color: var(--grey-color);
+}
+
+.welcomeSectionLine {
+    width: 100%;
+    border-bottom: 1px solid var(--grey-color2);
+    margin: 10px 0px;
+}
+
+.welcomeEnquirySection {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.welcomeEnquirybox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 6px;
+}
+
+.welcomeEnquirybox i {
+    font-size: 1.3rem;
+    color: var(--primary-color);
+}
+.welcomeEnquirybox p {
+    font-size: 0.76rem;
+}
+.welcomeEnquirybox h4 {
+    font-size: 0.86rem;
+    font-family: var(--third-heading);
+    font-weight: 500;
+}
+
+.totalUserSection {
+    width: 100%;
+    display: flex;
+    padding-block: 30px;
+    column-gap: 20px;
+    border-top: 2px solid var(--grey-color2);
+    border-bottom: 2px solid var(--grey-color2);
+}
+
+
+.totalUserBox {
+    flex-basis: 24%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 6px;
+}
+
+.totalUserBox i {
+    font-size: 1.3rem;
+    color: var(--secondory-color);
+}
+.totalUserBox p {
+    font-size: 0.70rem;
+    font-family: var(--first-heading);
+}
+.totalUserBox h3 {
+    font-size: 0.86rem;
+    font-family: var(--first-heading);
+    font-weight: 500;
+}
+

@@ -1,0 +1,83 @@
+/* navbar start */
+
+.navbar {
+    width: 100%;
+    height: 55px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 70px;
+}
+
+.logoBox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 5px;
+}
+
+.logoBox img {
+    width: 55px;
+    height: 50px;
+}
+
+.logoBox h1 {
+    font-size: 1.3rem;
+    font-family: Lucida Sans;
+    color: var(--primary-color);
+}
+
+.navLink {
+    color: #000;
+    font-family: var(--third-heading);
+    text-decoration: none;
+    font-size: 0.86rem;
+    margin: 0px 15px;
+}
+
+.navLink:hover {
+    font-size: 0.88rem;
+    transition: 0.1s;
+}
+
+.loginBox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 10px;
+}
+
+.loginBtn {
+    width: 70px;
+    height: 30px;
+    border: 1.5px solid var(--secondory-color);
+    border-radius: 25px;
+    font-size: 0.86rem;
+    font-family: var(--third-heading);
+    color: var(--primary-color);
+    background-color: transparent;
+}
+.registerBtn {
+    width: 115px;
+    height: 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 0.86rem;
+    font-family: var(--third-heading);
+    color: #fff;
+    background-color: var(--secondory-color);
+}
+
+.loginBtn:hover {
+    cursor: pointer;
+    transform: scale(1.01);
+    transition: 0.1s;
+}
+
+.registerBtn:hover {
+    cursor: pointer;
+     transform: scale(1.01);
+    transition: 0.1s;
+}
+
+/* navbar end */
