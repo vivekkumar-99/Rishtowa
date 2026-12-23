@@ -87,6 +87,11 @@
     color: var(--grey-color);
 }
 
+.contentAria h1 {
+    font-size: 2rem;
+    color: var(--primary-color);
+}
+
 .loginDetailsArea label {
     font-size: 12.4px;
     font-weight: 500;

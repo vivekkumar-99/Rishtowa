@@ -85,6 +85,10 @@
     font-size: 12px;
     color: var(--grey-color);
 }
+.contentAria h1 {
+    font-size: 1.6rem;
+    color: var(--primary-color);
+}
 .registerDetailsArea label {
     font-size: 12.4px;
     font-weight: 500;

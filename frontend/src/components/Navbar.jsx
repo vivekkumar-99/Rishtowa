@@ -1,7 +1,7 @@
 import { memo } from 'react';
 import logoImg from "../assets/logo.png"
 import styles from "../style/navbar.module.css"
-import { Link } from 'react-router';
+import { Link, NavLink } from 'react-router';
 
 const Navbar = () => {
   return (
@@ -14,15 +14,15 @@ const Navbar = () => {
           <h1>Rish<span style={{ color: "#EB7D00" }}>T</span>owa</h1>
         </div>
         <div className="linkBox">
-          <Link className={styles.navLink} to="/">Home</Link>
-          <Link className={styles.navLink} to="/find-matches">Find Matches</Link>
-          <Link className={styles.navLink} to="/about">About Us</Link>
-          <Link className={styles.navLink} to="/contact">Contact Us</Link>
+          <NavLink className={({isActive}) => isActive ? `${styles.navLink} ${styles.active}` : styles.navLink } to="/"><i class="fa-solid fa-house"></i> Home</NavLink>
+          <NavLink className={({isActive}) => isActive ? `${styles.navLink} ${styles.active}` : styles.navLink } to="/find-matches"> <i class="fa-solid fa-magnifying-glass"></i> Find Matches</NavLink>
+          <NavLink className={({isActive}) => isActive ? `${styles.navLink} ${styles.active}`: styles.navLink } to="/about"><i class="fa-solid fa-heart"></i> About Us</NavLink>
+          <NavLink className={({isActive}) => isActive ? `${styles.navLink} ${styles.active}` : styles.navLink } to="/contact"> <i class="fa-solid fa-headset"></i> Contact Us</NavLink>
         </div>
 
         <div className={styles.loginBox}>
-          <Link to="/register"><button className={styles.registerBtn}>Registration</button></Link>
-          <Link to="/login"><button className={styles.loginBtn}>Login</button></Link>
+          <NavLink to="/register"><button className={styles.registerBtn}>Registration</button></NavLink>
+          <NavLink to="/login"><button className={styles.loginBtn}>Login</button></NavLink>
         </div>
       </div>
 

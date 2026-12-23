@@ -31,12 +31,16 @@
     color: #000;
     font-family: var(--third-heading);
     text-decoration: none;
-    font-size: 0.86rem;
+    font-size: 0.80rem;
     margin: 0px 15px;
 }
 
+.active {
+    color: var(--secondory-color);
+}
+
 .navLink:hover {
-    font-size: 0.88rem;
+    color: var(--secondory-color);
     transition: 0.1s;
 }
 
