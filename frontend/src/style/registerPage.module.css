@@ -11,69 +11,6 @@
     font-family: var(--first-heading);
 }
 
-.registerBox {
-    width: 80%;
-    height: auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: #fff;
-    border-radius: 20px;
-}
-
-.registerImgArea {
-    width: 50%;
-    height: 690px;
-    background-image: url("../assets/register_image.png");
-    background-size: cover;
-    background-position: center;
-    border-radius: 20px 0px 0px 20px;
-    display: flex;
-    justify-content: center;
-    align-items: start;
-}
-
-.logoBox {
-    width: 80%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    /* row-gap: 10px; */
-    margin-top: 20px;
-}
-
-.logoBox img {
-    width: 180px;
-}
-
-.logoBox h1 {
-    font-size: 40px;
-    color: var(--primary-color);
-}
-
-.logoBox h3 {
-    font-size: 24px;
-    text-align: center;
-}
-
-.logoBox p {
-    font-size: 14px;
-    text-align: center;
-    color: var(--grey-color);
-}
-
-.registerDetailsArea {
-    width: 50%;
-    height: 690px;
-    background-color: #fff;
-    display: flex;
-    flex-direction: column;
-     border-radius: 0px 20px 20px 0px;
-     padding: 10px 20px;
-     row-gap: 10px;
-}
-
 .contentAria {
     display: flex;
     align-items: center;
@@ -89,17 +26,53 @@
     font-size: 1.6rem;
     color: var(--primary-color);
 }
-.registerDetailsArea label {
-    font-size: 12.4px;
-    font-weight: 500;
+
+.registerBox {
+    width: 85%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #fff;
+    border-radius: 20px;
+    row-gap: 24px;
+    padding: 30px;
 }
 
-.registerDetailsArea i {
+.inputSection {
+    width: 100%;
+    gap: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.inputBox {
+    width: 32%;
+}
+
+.inputBox select {
+    width: 200px;
+    height: 30px;
+    border: none;
+    outline: none;
+    color: gray;
+}
+
+.registerBox label {
+    font-size: 0.76rem;
+    font-family: var(--third-heading);
+    font-weight: 400;
+}
+
+.registerBox i {
     font-size: 14px;
     color: var(--grey-color);
 }
 
-.registerDetailsArea input {
+.registerBox input {
     width: 349px;
     height: 30px;
     border: none;
@@ -109,7 +82,7 @@
 }
 
 .nameArea {
-    width: 350px;
+    width: 247px;
     height: auto;
     border: 1px solid var(--grey-color);
     display: flex;
@@ -121,7 +94,7 @@
     margin-top: 5px;
 }
 
-.registerDetailsArea button {
+.registerBox button {
     height: 37px;
     font-size: 15px;
     border: none;
@@ -131,13 +104,13 @@
     margin-top: 8px;
 }
 
-.registerDetailsArea button:hover {
+.registerBox button:hover {
     cursor: pointer;
     transform: scale(1.02);
     transition: 0.3s;
 }
 
-.registerDetailsArea p {
+.registerBox p {
     color: var(--grey-color);
     font-size: 12px;
     text-align: center;

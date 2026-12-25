@@ -1,16 +1,30 @@
 import { memo, useEffect, useState } from 'react';
-import styles from "../style/userPage.module.css"
-import axios from "axios"
+import styles from "../style/findMatches.module.css"
 import Navbar from './Navbar';
+import axios from "axios"
+
 
 const FindMatches = () => {
 
+    const [userData, setUserData] = useState([])
+
+    const getUserData = async() => {
+        const response = await axios.get("http://localhost:4700/api/users")
+        setUserData(response.data)
+    }
+
+    useEffect(() => {
+        getUserData()
+    },[])
 
     return (
         <>
         <Navbar/>
-            <h1>userpage</h1>
-
+        {
+            userData.map((val, id) => (
+                <h1 key={id}>{val.fullName}</h1>
+            ))
+        }
         </>
     );
 };
